@@ -5,6 +5,7 @@ An NLP-based News Topic Classification web application that automatically classi
 Built using Python, Natural Language Processing (NLP), Machine Learning, and Streamlit, this project allows users to classify individual news articles as well as multiple articles through CSV file uploads.
 
 **GitHub Repository:** [NLP-Project](https://github.com/ikhushichauhan/NLP-Project)  
+
 **Live Demo:** [Haryana News](https://haryana-news.streamlit.app/)
 
 ---
